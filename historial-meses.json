@@ -1,4 +1,34 @@
 {
+    "2026-12":  {
+                    "boletas":  2,
+                    "clientesEnt":  127,
+                    "repartos":  1,
+                    "cierreFinal":  false,
+                    "actualizado":  "2026-12-01",
+                    "facturado":  20129803,
+                    "clientesSac":  127,
+                    "entregadas":  2,
+                    "premiosTotal":  0,
+                    "cartonesSacados":  0,
+                    "ranking":  {
+                                    "nombre":  "Emanuel Valentino Cossu",
+                                    "repartos":  1,
+                                    "asist":  4,
+                                    "efE":  100,
+                                    "efC":  0,
+                                    "premio":  0,
+                                    "recBol":  0,
+                                    "compSac":  9,
+                                    "impRech":  0
+                                },
+                    "efGeneral":  100,
+                    "fleteros":  1,
+                    "boletasRech":  0,
+                    "boletasSac":  155,
+                    "plataRech":  0,
+                    "cartonGeneral":  0,
+                    "cartonesVueltos":  0
+                },
     "2026-08":  {
                     "premiosTotal":  0,
                     "boletas":  9534,
