@@ -29,122 +29,6 @@
                     "cartonGeneral":  0,
                     "cartonesVueltos":  0
                 },
-    "2026-08":  {
-                    "premiosTotal":  0,
-                    "boletas":  9534,
-                    "entregadas":  9127,
-                    "repartos":  250,
-                    "boletasSac":  8346,
-                    "clientesSac":  6010,
-                    "cartonesSacados":  5093,
-                    "efGeneral":  95.7,
-                    "ranking":  [
-                                    {
-                                        "nombre":  "Leo Damian Moncada",
-                                        "repartos":  22,
-                                        "asist":  100,
-                                        "efE":  97.8,
-                                        "efC":  46.9,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Ezequiel Dario Gargan",
-                                        "repartos":  22,
-                                        "asist":  100,
-                                        "efE":  97.6,
-                                        "efC":  48.3,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Mario Luis Gastiarena",
-                                        "repartos":  22,
-                                        "asist":  100,
-                                        "efE":  97.5,
-                                        "efC":  66.3,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Leandro Martín Cossu",
-                                        "repartos":  18,
-                                        "asist":  86,
-                                        "efE":  96.5,
-                                        "efC":  69.6,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Diego Andrés Martorello",
-                                        "repartos":  25,
-                                        "asist":  100,
-                                        "efE":  96.3,
-                                        "efC":  49.2,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Enzo Julián Rizzoni",
-                                        "repartos":  17,
-                                        "asist":  81,
-                                        "efE":  95.9,
-                                        "efC":  67.4,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Marcelo Javier Acuña",
-                                        "repartos":  22,
-                                        "asist":  100,
-                                        "efE":  95.4,
-                                        "efC":  70.9,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Edgardo Jacinto Gomez",
-                                        "repartos":  27,
-                                        "asist":  100,
-                                        "efE":  95,
-                                        "efC":  63.5,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Emanuel Valentino Cossu",
-                                        "repartos":  22,
-                                        "asist":  100,
-                                        "efE":  94.9,
-                                        "efC":  78.5,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Algañaraz German Marcelo",
-                                        "repartos":  9,
-                                        "asist":  43,
-                                        "efE":  94,
-                                        "efC":  43.5,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Alejandro Fabian Maiorano",
-                                        "repartos":  21,
-                                        "asist":  100,
-                                        "efE":  93.5,
-                                        "efC":  69.9,
-                                        "premio":  0
-                                    },
-                                    {
-                                        "nombre":  "Rodrigo Martin Soto",
-                                        "repartos":  23,
-                                        "asist":  100,
-                                        "efE":  92.3,
-                                        "efC":  63.9,
-                                        "premio":  0
-                                    }
-                                ],
-                    "plataRech":  21143930,
-                    "clientesEnt":  5881,
-                    "cartonesVueltos":  3179,
-                    "actualizado":  "2026-09-08",
-                    "boletasRech":  259,
-                    "cierreFinal":  true,
-                    "cartonGeneral":  62.4,
-                    "fleteros":  12
-                },
     "2026-11":  {
                     "boletas":  9559,
                     "clientesEnt":  6309,
@@ -412,6 +296,122 @@
                     "boletasRech":  252,
                     "cierreFinal":  true,
                     "cartonGeneral":  76.5,
+                    "fleteros":  12
+                },
+    "2026-08":  {
+                    "premiosTotal":  0,
+                    "boletas":  9534,
+                    "entregadas":  9127,
+                    "repartos":  250,
+                    "boletasSac":  8346,
+                    "clientesSac":  6010,
+                    "cartonesSacados":  5093,
+                    "efGeneral":  95.7,
+                    "ranking":  [
+                                    {
+                                        "nombre":  "Leo Damian Moncada",
+                                        "repartos":  22,
+                                        "asist":  100,
+                                        "efE":  97.8,
+                                        "efC":  46.9,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Ezequiel Dario Gargan",
+                                        "repartos":  22,
+                                        "asist":  100,
+                                        "efE":  97.6,
+                                        "efC":  48.3,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Mario Luis Gastiarena",
+                                        "repartos":  22,
+                                        "asist":  100,
+                                        "efE":  97.5,
+                                        "efC":  66.3,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Leandro Martín Cossu",
+                                        "repartos":  18,
+                                        "asist":  86,
+                                        "efE":  96.5,
+                                        "efC":  69.6,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Diego Andrés Martorello",
+                                        "repartos":  25,
+                                        "asist":  100,
+                                        "efE":  96.3,
+                                        "efC":  49.2,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Enzo Julián Rizzoni",
+                                        "repartos":  17,
+                                        "asist":  81,
+                                        "efE":  95.9,
+                                        "efC":  67.4,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Marcelo Javier Acuña",
+                                        "repartos":  22,
+                                        "asist":  100,
+                                        "efE":  95.4,
+                                        "efC":  70.9,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Edgardo Jacinto Gomez",
+                                        "repartos":  27,
+                                        "asist":  100,
+                                        "efE":  95,
+                                        "efC":  63.5,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Emanuel Valentino Cossu",
+                                        "repartos":  22,
+                                        "asist":  100,
+                                        "efE":  94.9,
+                                        "efC":  78.5,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Algañaraz German Marcelo",
+                                        "repartos":  9,
+                                        "asist":  43,
+                                        "efE":  94,
+                                        "efC":  43.5,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Alejandro Fabian Maiorano",
+                                        "repartos":  21,
+                                        "asist":  100,
+                                        "efE":  93.5,
+                                        "efC":  69.9,
+                                        "premio":  0
+                                    },
+                                    {
+                                        "nombre":  "Rodrigo Martin Soto",
+                                        "repartos":  23,
+                                        "asist":  100,
+                                        "efE":  92.3,
+                                        "efC":  63.9,
+                                        "premio":  0
+                                    }
+                                ],
+                    "plataRech":  21143930,
+                    "clientesEnt":  5881,
+                    "cartonesVueltos":  3179,
+                    "actualizado":  "2026-09-08",
+                    "boletasRech":  259,
+                    "cierreFinal":  true,
+                    "cartonGeneral":  62.4,
                     "fleteros":  12
                 },
     "2026-10":  {

@@ -1,5 +1,5 @@
 /* GENERADO AUTOMATICAMENTE por robot-nube.ps1 (API Gescom, GitHub Actions) - NO EDITAR A MANO
-   Ultima actualizacion: 2026-12-01 04:46 */
+   Ultima actualizacion: 2026-12-01 07:31 */
 window.__TP_CONFIG__ = { SHEET_CSV_URL: '', umbrales: { bueno: 90, medio: 75 }, diasHistorial: 14 };
 window.__TP_DATA__ = { registros: [
  {"fecha":"2026-12-01","fletero":"Emanuel Valentino Cossu","zona":"","repartos":1,"entregas_asignadas":2,"entregas_realizadas":2,"cartones_a_retornar":0,"cartones_retornados":0}
