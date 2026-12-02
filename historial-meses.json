@@ -1,13 +1,13 @@
 {
     "2026-12":  {
-                    "boletas":  894,
+                    "boletas":  893,
                     "clientesEnt":  595,
-                    "repartos":  26,
+                    "repartos":  25,
                     "cierreFinal":  false,
                     "actualizado":  "2026-12-02",
                     "facturado":  102285928,
                     "clientesSac":  595,
-                    "entregadas":  893,
+                    "entregadas":  892,
                     "premiosTotal":  0,
                     "cartonesSacados":  0,
                     "ranking":  [
@@ -90,8 +90,8 @@
                                     },
                                     {
                                         "nombre":  "Enzo Julián Rizzoni",
-                                        "repartos":  3,
-                                        "asist":  13,
+                                        "repartos":  2,
+                                        "asist":  9,
                                         "efE":  100,
                                         "efC":  0,
                                         "premio":  0,
