@@ -1,13 +1,13 @@
 {
     "2026-12":  {
-                    "boletas":  632,
-                    "clientesEnt":  426,
+                    "boletas":  894,
+                    "clientesEnt":  595,
                     "repartos":  26,
                     "cierreFinal":  false,
                     "actualizado":  "2026-12-02",
-                    "facturado":  67292192,
-                    "clientesSac":  426,
-                    "entregadas":  631,
+                    "facturado":  102285928,
+                    "clientesSac":  595,
+                    "entregadas":  893,
                     "premiosTotal":  0,
                     "cartonesSacados":  0,
                     "ranking":  [
@@ -19,7 +19,7 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  64,
+                                        "compSac":  89,
                                         "impRech":  0
                                     },
                                     {
@@ -30,7 +30,7 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  57,
+                                        "compSac":  73,
                                         "impRech":  1334
                                     },
                                     {
@@ -41,7 +41,7 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  44,
+                                        "compSac":  64,
                                         "impRech":  0
                                     },
                                     {
@@ -52,7 +52,7 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  44,
+                                        "compSac":  62,
                                         "impRech":  28500
                                     },
                                     {
@@ -63,7 +63,7 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  56,
+                                        "compSac":  77,
                                         "impRech":  0
                                     },
                                     {
@@ -74,7 +74,7 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  38,
+                                        "compSac":  55,
                                         "impRech":  0
                                     },
                                     {
@@ -85,7 +85,7 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  60,
+                                        "compSac":  87,
                                         "impRech":  0
                                     },
                                     {
@@ -96,7 +96,7 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  9,
+                                        "compSac":  2,
                                         "impRech":  0
                                     },
                                     {
@@ -118,25 +118,25 @@
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  85,
+                                        "compSac":  117,
                                         "impRech":  0
                                     },
                                     {
                                         "nombre":  "Edgardo Jacinto Gomez",
                                         "repartos":  4,
                                         "asist":  17,
-                                        "efE":  98.8,
+                                        "efE":  99.1,
                                         "efC":  0,
                                         "premio":  0,
                                         "recBol":  0,
-                                        "compSac":  41,
+                                        "compSac":  97,
                                         "impRech":  164199
                                     }
                                 ],
-                    "efGeneral":  99.8,
+                    "efGeneral":  99.9,
                     "fleteros":  11,
                     "boletasRech":  0,
-                    "boletasSac":  551,
+                    "boletasSac":  798,
                     "plataRech":  194033,
                     "cartonGeneral":  0,
                     "cartonesVueltos":  0
