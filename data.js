@@ -1,5 +1,5 @@
 /* GENERADO AUTOMATICAMENTE por robot-nube.ps1 (API Gescom, GitHub Actions) - NO EDITAR A MANO
-   Ultima actualizacion: 2026-12-17 13:44 */
+   Ultima actualizacion: 2026-12-17 15:32 */
 window.__TP_CONFIG__ = { SHEET_CSV_URL: '', umbrales: { bueno: 90, medio: 75 }, diasHistorial: 14 };
 window.__TP_DATA__ = { registros: [
  {"fecha":"2026-12-01","fletero":"Alejandro Fabian Maiorano","zona":"","repartos":1,"entregas_asignadas":22,"entregas_realizadas":20,"cartones_a_retornar":0,"cartones_retornados":0}
@@ -106,7 +106,7 @@ window.__TP_DATA__ = { registros: [
 ,{"fecha":"2026-12-14","fletero":"Algañaraz German Marcelo","zona":"","repartos":1,"entregas_asignadas":23,"entregas_realizadas":23,"cartones_a_retornar":45,"cartones_retornados":34}
 ,{"fecha":"2026-12-14","fletero":"Diego Andrés Martorello","zona":"","repartos":2,"entregas_asignadas":77,"entregas_realizadas":63,"cartones_a_retornar":86,"cartones_retornados":75}
 ,{"fecha":"2026-12-14","fletero":"Edgardo Jacinto Gomez","zona":"","repartos":1,"entregas_asignadas":19,"entregas_realizadas":18,"cartones_a_retornar":46,"cartones_retornados":46}
-,{"fecha":"2026-12-14","fletero":"Emanuel Valentino Cossu","zona":"","repartos":1,"entregas_asignadas":18,"entregas_realizadas":18,"cartones_a_retornar":0,"cartones_retornados":0}
+,{"fecha":"2026-12-14","fletero":"Emanuel Valentino Cossu","zona":"","repartos":1,"entregas_asignadas":18,"entregas_realizadas":18,"cartones_a_retornar":42,"cartones_retornados":42}
 ,{"fecha":"2026-12-14","fletero":"Enzo Julián Rizzoni","zona":"","repartos":1,"entregas_asignadas":10,"entregas_realizadas":9,"cartones_a_retornar":26,"cartones_retornados":26}
 ,{"fecha":"2026-12-14","fletero":"Ezequiel Dario Gargan","zona":"","repartos":1,"entregas_asignadas":27,"entregas_realizadas":24,"cartones_a_retornar":46,"cartones_retornados":39}
 ,{"fecha":"2026-12-14","fletero":"Leandro Martín Cossu","zona":"","repartos":1,"entregas_asignadas":37,"entregas_realizadas":27,"cartones_a_retornar":39,"cartones_retornados":24}
@@ -117,7 +117,7 @@ window.__TP_DATA__ = { registros: [
 ,{"fecha":"2026-12-15","fletero":"Algañaraz German Marcelo","zona":"","repartos":1,"entregas_asignadas":46,"entregas_realizadas":44,"cartones_a_retornar":54,"cartones_retornados":29}
 ,{"fecha":"2026-12-15","fletero":"Diego Andrés Martorello","zona":"","repartos":2,"entregas_asignadas":61,"entregas_realizadas":61,"cartones_a_retornar":108,"cartones_retornados":96}
 ,{"fecha":"2026-12-15","fletero":"Edgardo Jacinto Gomez","zona":"","repartos":1,"entregas_asignadas":43,"entregas_realizadas":40,"cartones_a_retornar":44,"cartones_retornados":44}
-,{"fecha":"2026-12-15","fletero":"Emanuel Valentino Cossu","zona":"","repartos":1,"entregas_asignadas":48,"entregas_realizadas":48,"cartones_a_retornar":0,"cartones_retornados":0}
+,{"fecha":"2026-12-15","fletero":"Emanuel Valentino Cossu","zona":"","repartos":1,"entregas_asignadas":48,"entregas_realizadas":48,"cartones_a_retornar":48,"cartones_retornados":40}
 ,{"fecha":"2026-12-15","fletero":"Ezequiel Dario Gargan","zona":"","repartos":1,"entregas_asignadas":49,"entregas_realizadas":49,"cartones_a_retornar":49,"cartones_retornados":38}
 ,{"fecha":"2026-12-15","fletero":"Leandro Martín Cossu","zona":"","repartos":1,"entregas_asignadas":31,"entregas_realizadas":27,"cartones_a_retornar":49,"cartones_retornados":49}
 ,{"fecha":"2026-12-15","fletero":"Leo Damian Moncada","zona":"","repartos":1,"entregas_asignadas":30,"entregas_realizadas":29,"cartones_a_retornar":51,"cartones_retornados":47}
@@ -126,8 +126,8 @@ window.__TP_DATA__ = { registros: [
 ,{"fecha":"2026-12-15","fletero":"Rodrigo Martin Soto","zona":"","repartos":1,"entregas_asignadas":18,"entregas_realizadas":14,"cartones_a_retornar":36,"cartones_retornados":28}
 ,{"fecha":"2026-12-16","fletero":"Alejandro Fabian Maiorano","zona":"","repartos":2,"entregas_asignadas":46,"entregas_realizadas":45,"cartones_a_retornar":98,"cartones_retornados":76}
 ,{"fecha":"2026-12-16","fletero":"Diego Andrés Martorello","zona":"","repartos":2,"entregas_asignadas":60,"entregas_realizadas":60,"cartones_a_retornar":88,"cartones_retornados":78}
-,{"fecha":"2026-12-16","fletero":"Edgardo Jacinto Gomez","zona":"","repartos":2,"entregas_asignadas":61,"entregas_realizadas":61,"cartones_a_retornar":46,"cartones_retornados":46}
-,{"fecha":"2026-12-16","fletero":"Emanuel Valentino Cossu","zona":"","repartos":1,"entregas_asignadas":44,"entregas_realizadas":44,"cartones_a_retornar":0,"cartones_retornados":0}
+,{"fecha":"2026-12-16","fletero":"Edgardo Jacinto Gomez","zona":"","repartos":2,"entregas_asignadas":61,"entregas_realizadas":61,"cartones_a_retornar":95,"cartones_retornados":95}
+,{"fecha":"2026-12-16","fletero":"Emanuel Valentino Cossu","zona":"","repartos":1,"entregas_asignadas":44,"entregas_realizadas":44,"cartones_a_retornar":52,"cartones_retornados":52}
 ,{"fecha":"2026-12-16","fletero":"Ezequiel Dario Gargan","zona":"","repartos":1,"entregas_asignadas":35,"entregas_realizadas":35,"cartones_a_retornar":49,"cartones_retornados":37}
 ,{"fecha":"2026-12-16","fletero":"Leandro Martín Cossu","zona":"","repartos":1,"entregas_asignadas":25,"entregas_realizadas":25,"cartones_a_retornar":50,"cartones_retornados":45}
 ,{"fecha":"2026-12-16","fletero":"Leo Damian Moncada","zona":"","repartos":1,"entregas_asignadas":21,"entregas_realizadas":21,"cartones_a_retornar":45,"cartones_retornados":38}

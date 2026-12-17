@@ -9,7 +9,7 @@
                     "clientesSac":  3828,
                     "entregadas":  5353,
                     "premiosTotal":  0,
-                    "cartonesSacados":  6298,
+                    "cartonesSacados":  6489,
                     "ranking":  [
                                     {
                                         "nombre":  "Ezequiel Dario Gargan",
@@ -38,7 +38,7 @@
                                         "repartos":  14,
                                         "asist":  61,
                                         "efE":  97,
-                                        "efC":  69.2,
+                                        "efC":  75.9,
                                         "premio":  0,
                                         "recBol":  4,
                                         "compSac":  431,
@@ -49,7 +49,7 @@
                                         "repartos":  15,
                                         "asist":  65,
                                         "efE":  97,
-                                        "efC":  90.7,
+                                        "efC":  91.4,
                                         "premio":  0,
                                         "recBol":  7,
                                         "compSac":  481,
@@ -149,8 +149,8 @@
                     "boletasRech":  139,
                     "boletasSac":  4945,
                     "plataRech":  15012481,
-                    "cartonGeneral":  76.7,
-                    "cartonesVueltos":  4830
+                    "cartonGeneral":  77.3,
+                    "cartonesVueltos":  5013
                 },
     "2026-11":  {
                     "boletas":  9911,
