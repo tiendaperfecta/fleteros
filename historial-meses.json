@@ -1,15 +1,15 @@
 {
     "2026-12":  {
-                    "boletas":  6015,
-                    "clientesEnt":  4085,
+                    "boletas":  6012,
+                    "clientesEnt":  4084,
                     "repartos":  186,
                     "cierreFinal":  false,
                     "actualizado":  "2026-12-18",
-                    "facturado":  625875166,
-                    "clientesSac":  4166,
-                    "entregadas":  5735,
+                    "facturado":  625816762,
+                    "clientesSac":  4165,
+                    "entregadas":  5732,
                     "premiosTotal":  0,
-                    "cartonesSacados":  6775,
+                    "cartonesSacados":  6940,
                     "ranking":  [
                                     {
                                         "nombre":  "Ezequiel Dario Gargan",
@@ -48,11 +48,11 @@
                                         "nombre":  "Emanuel Valentino Cossu",
                                         "repartos":  15,
                                         "asist":  65,
-                                        "efE":  96.5,
+                                        "efE":  96.4,
                                         "efC":  75.5,
                                         "premio":  0,
                                         "recBol":  8,
-                                        "compSac":  467,
+                                        "compSac":  466,
                                         "impRech":  796261
                                     },
                                     {
@@ -71,7 +71,7 @@
                                         "repartos":  14,
                                         "asist":  61,
                                         "efE":  96,
-                                        "efC":  81.7,
+                                        "efC":  82.9,
                                         "premio":  0,
                                         "recBol":  10,
                                         "compSac":  393,
@@ -82,7 +82,7 @@
                                         "repartos":  15,
                                         "asist":  65,
                                         "efE":  95.3,
-                                        "efC":  76.4,
+                                        "efC":  78.3,
                                         "premio":  0,
                                         "recBol":  6,
                                         "compSac":  389,
@@ -115,7 +115,7 @@
                                         "repartos":  15,
                                         "asist":  65,
                                         "efE":  93.7,
-                                        "efC":  66.7,
+                                        "efC":  62,
                                         "premio":  0,
                                         "recBol":  14,
                                         "compSac":  426,
@@ -147,10 +147,10 @@
                     "efGeneral":  95.3,
                     "fleteros":  12,
                     "boletasRech":  157,
-                    "boletasSac":  5356,
+                    "boletasSac":  5355,
                     "plataRech":  16028360,
-                    "cartonGeneral":  77.5,
-                    "cartonesVueltos":  5251
+                    "cartonGeneral":  77.3,
+                    "cartonesVueltos":  5367
                 },
     "2026-11":  {
                     "boletas":  9911,
