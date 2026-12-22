@@ -1,13 +1,13 @@
 {
     "2026-12":  {
-                    "boletas":  6912,
-                    "clientesEnt":  4754,
+                    "boletas":  6916,
+                    "clientesEnt":  4758,
                     "repartos":  210,
                     "cierreFinal":  false,
                     "actualizado":  "2026-12-22",
-                    "facturado":  733594836,
-                    "clientesSac":  4851,
-                    "entregadas":  6587,
+                    "facturado":  733892908,
+                    "clientesSac":  4855,
+                    "entregadas":  6591,
                     "premiosTotal":  0,
                     "cartonesSacados":  7979,
                     "ranking":  [
@@ -74,7 +74,7 @@
                                         "efC":  92.9,
                                         "premio":  0,
                                         "recBol":  12,
-                                        "compSac":  562,
+                                        "compSac":  566,
                                         "impRech":  1127352
                                     },
                                     {
@@ -147,7 +147,7 @@
                     "efGeneral":  95.3,
                     "fleteros":  12,
                     "boletasRech":  181,
-                    "boletasSac":  6228,
+                    "boletasSac":  6232,
                     "plataRech":  17796312,
                     "cartonGeneral":  78.6,
                     "cartonesVueltos":  6274
