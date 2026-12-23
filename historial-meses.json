@@ -1,13 +1,13 @@
 {
     "2026-12":  {
-                    "boletas":  7463,
+                    "boletas":  7454,
                     "clientesEnt":  5229,
-                    "repartos":  224,
+                    "repartos":  219,
                     "cierreFinal":  false,
                     "actualizado":  "2026-12-23",
                     "facturado":  810323296,
                     "clientesSac":  5334,
-                    "entregadas":  7120,
+                    "entregadas":  7111,
                     "premiosTotal":  0,
                     "cartonesSacados":  8597,
                     "ranking":  [
@@ -68,8 +68,8 @@
                                     },
                                     {
                                         "nombre":  "Marcelo Javier Acuña",
-                                        "repartos":  18,
-                                        "asist":  78,
+                                        "repartos":  17,
+                                        "asist":  74,
                                         "efE":  95.8,
                                         "efC":  82.7,
                                         "premio":  0,
@@ -90,8 +90,8 @@
                                     },
                                     {
                                         "nombre":  "Edgardo Jacinto Gomez",
-                                        "repartos":  21,
-                                        "asist":  91,
+                                        "repartos":  20,
+                                        "asist":  87,
                                         "efE":  94.9,
                                         "efC":  93.4,
                                         "premio":  0,
@@ -101,8 +101,8 @@
                                     },
                                     {
                                         "nombre":  "Leandro Martín Cossu",
-                                        "repartos":  18,
-                                        "asist":  78,
+                                        "repartos":  17,
+                                        "asist":  74,
                                         "efE":  94.4,
                                         "efC":  66.4,
                                         "premio":  0,
@@ -112,7 +112,7 @@
                                     },
                                     {
                                         "nombre":  "Diego Andrés Martorello",
-                                        "repartos":  33,
+                                        "repartos":  32,
                                         "asist":  100,
                                         "efE":  94.2,
                                         "efC":  77.9,
@@ -134,8 +134,8 @@
                                     },
                                     {
                                         "nombre":  "Rodrigo Martin Soto",
-                                        "repartos":  17,
-                                        "asist":  74,
+                                        "repartos":  16,
+                                        "asist":  70,
                                         "efE":  91.8,
                                         "efC":  74.4,
                                         "premio":  0,
