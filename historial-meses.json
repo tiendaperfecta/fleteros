@@ -1,13 +1,13 @@
 {
     "2026-12":  {
-                    "boletas":  9621,
-                    "clientesEnt":  6894,
-                    "repartos":  300,
+                    "boletas":  9743,
+                    "clientesEnt":  6891,
+                    "repartos":  306,
                     "cierreFinal":  false,
-                    "actualizado":  "2026-12-31",
+                    "actualizado":  "2027-01-01",
                     "facturado":  1124485506,
                     "clientesSac":  7043,
-                    "entregadas":  9156,
+                    "entregadas":  9266,
                     "premiosTotal":  0,
                     "cartonesSacados":  11627,
                     "ranking":  [
@@ -31,67 +31,56 @@
                                         "premio":  0,
                                         "recBol":  18,
                                         "compSac":  951,
-                                        "impRech":  2571276
+                                        "impRech":  2573041
                                     },
                                     {
                                         "nombre":  "Mario Luis Gastiarena",
                                         "repartos":  20,
                                         "asist":  87,
-                                        "efE":  97.1,
+                                        "efE":  97,
                                         "efC":  85,
                                         "premio":  0,
-                                        "recBol":  12,
+                                        "recBol":  13,
                                         "compSac":  575,
-                                        "impRech":  2175670
+                                        "impRech":  2188117
                                     },
                                     {
                                         "nombre":  "Enzo Julián Rizzoni",
                                         "repartos":  25,
                                         "asist":  100,
-                                        "efE":  96.4,
+                                        "efE":  96.1,
                                         "efC":  88.3,
                                         "premio":  0,
-                                        "recBol":  10,
+                                        "recBol":  12,
                                         "compSac":  462,
-                                        "impRech":  2363285
+                                        "impRech":  2539999
                                     },
                                     {
                                         "nombre":  "Marcelo Javier Acuña",
                                         "repartos":  24,
                                         "asist":  100,
-                                        "efE":  95.8,
+                                        "efE":  95.7,
                                         "efC":  83,
                                         "premio":  0,
                                         "recBol":  13,
                                         "compSac":  645,
-                                        "impRech":  1331793
+                                        "impRech":  1338321
                                     },
                                     {
-                                        "nombre":  "Emanuel Valentino Cossu",
-                                        "repartos":  23,
-                                        "asist":  100,
-                                        "efE":  95,
-                                        "efC":  81,
-                                        "premio":  0,
-                                        "recBol":  16,
-                                        "compSac":  712,
-                                        "impRech":  1430307
-                                    },
-                                    {
-                                        "nombre":  "Edgardo Jacinto Gomez",
-                                        "repartos":  28,
+                                        "nombre":  "Algañaraz German Marcelo",
+                                        "repartos":  24,
                                         "asist":  100,
                                         "efE":  94.9,
-                                        "efC":  94.8,
+                                        "efC":  73.9,
                                         "premio":  0,
-                                        "recBol":  18,
-                                        "compSac":  818,
-                                        "impRech":  1660771
+                                        "recBol":  32,
+                                        "compSac":  743,
+                                        "impRech":  2268565
                                     },
                                     {
                                         "nombre":  "Leandro Martín Cossu",
-                                        "repartos":  22,
-                                        "asist":  96,
+                                        "repartos":  23,
+                                        "asist":  100,
                                         "efE":  94.9,
                                         "efC":  71.3,
                                         "premio":  0,
@@ -100,21 +89,32 @@
                                         "impRech":  2256193
                                     },
                                     {
-                                        "nombre":  "Algañaraz German Marcelo",
-                                        "repartos":  23,
+                                        "nombre":  "Emanuel Valentino Cossu",
+                                        "repartos":  24,
                                         "asist":  100,
                                         "efE":  94.8,
-                                        "efC":  73.9,
+                                        "efC":  81,
                                         "premio":  0,
-                                        "recBol":  32,
-                                        "compSac":  743,
-                                        "impRech":  2268565
+                                        "recBol":  16,
+                                        "compSac":  712,
+                                        "impRech":  1462885
+                                    },
+                                    {
+                                        "nombre":  "Edgardo Jacinto Gomez",
+                                        "repartos":  28,
+                                        "asist":  100,
+                                        "efE":  94.8,
+                                        "efC":  94.8,
+                                        "premio":  0,
+                                        "recBol":  19,
+                                        "compSac":  818,
+                                        "impRech":  1732486
                                     },
                                     {
                                         "nombre":  "Diego Andrés Martorello",
-                                        "repartos":  43,
+                                        "repartos":  45,
                                         "asist":  100,
-                                        "efE":  94.2,
+                                        "efE":  94.3,
                                         "efC":  76.8,
                                         "premio":  0,
                                         "recBol":  57,
@@ -125,7 +125,7 @@
                                         "nombre":  "Alejandro Fabian Maiorano",
                                         "repartos":  24,
                                         "asist":  100,
-                                        "efE":  92.7,
+                                        "efE":  92.8,
                                         "efC":  82,
                                         "premio":  0,
                                         "recBol":  26,
@@ -134,21 +134,21 @@
                                     },
                                     {
                                         "nombre":  "Rodrigo Martin Soto",
-                                        "repartos":  22,
-                                        "asist":  96,
-                                        "efE":  91.9,
+                                        "repartos":  23,
+                                        "asist":  100,
+                                        "efE":  91.6,
                                         "efC":  74.7,
                                         "premio":  0,
-                                        "recBol":  28,
+                                        "recBol":  30,
                                         "compSac":  512,
-                                        "impRech":  3047825
+                                        "impRech":  3248538
                                     }
                                 ],
-                    "efGeneral":  95.2,
+                    "efGeneral":  95.1,
                     "fleteros":  12,
-                    "boletasRech":  262,
+                    "boletasRech":  268,
                     "boletasSac":  8948,
-                    "plataRech":  24857161,
+                    "plataRech":  25359621,
                     "cartonGeneral":  80.4,
                     "cartonesVueltos":  9348
                 },
